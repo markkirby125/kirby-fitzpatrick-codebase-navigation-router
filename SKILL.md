@@ -1,6 +1,6 @@
 ---
 name: kirby-fitzpatrick-codebase-navigation-router
-description: "Index and navigate codebase contracts before executing code mutations." Use this when working on fitzpatrick codebase navigation router.
+description: "Index and navigate codebase contracts before executing code mutations. Use this when working on fitzpatrick codebase navigation router."
 category: "Writing & Communication"
 triggers:
   - "codebase navigation router"
